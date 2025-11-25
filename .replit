@@ -63,3 +63,6 @@ outputType = "webview"
 task = "shell.exec"
 args = "node be.js"
 waitForPort = 5000
+
+[agent]
+expertMode = true
