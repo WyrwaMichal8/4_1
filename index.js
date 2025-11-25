@@ -64,6 +64,10 @@ app.get("/math/power/:base/:exponent", (req, res) => {
   res.json(response);
 });
 
+app.get("/jokebook/categories", (req, res) => {
+  res.json(categories);
+});
+
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
   console.log(`Server listening on port ${PORT}`);

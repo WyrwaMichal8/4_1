@@ -61,5 +61,5 @@ outputType = "webview"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "node index.js"
+args = "node be.js"
 waitForPort = 5000

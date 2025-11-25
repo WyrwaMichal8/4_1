@@ -1,3 +1,8 @@
+"use strict";
+
+const express = require("express");
+const app = express();
+
 let categories = ["funnyJoke", "lameJoke"];
 
 let funnyJoke = [
@@ -16,7 +21,7 @@ let funnyJoke = [
   {
     joke: "Co mówi jeden bit do drugiego?",
 
-    response: "„Trzymaj się, zaraz się przestawiamy!”",
+    response: "Trzymaj się, zaraz się przestawiamy!",
   },
 ];
 
@@ -33,3 +38,12 @@ let lameJoke = [
     response: "Błyskawiczny kompilator!",
   },
 ];
+
+app.get("/jokebook/categories", (req, res) => {
+  res.json(categories);
+});
+
+const PORT = process.env.PORT || 5000;
+app.listen(PORT, () => {
+  console.log(`Jokebook server listening on port ${PORT}`);
+});
